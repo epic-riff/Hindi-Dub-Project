@@ -1,0 +1,37 @@
+{
+  "name": "hindi-dub-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/core.mjs",
+    "build": "tsc && vite build && node offline.mjs",
+    "browser": "node tests/browser.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/epic-riff/Hindi-Dub-Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/epic-riff/Hindi-Dub-Project/issues"
+  },
+  "homepage": "https://github.com/epic-riff/Hindi-Dub-Project#readme",
+  "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/noto-sans-devanagari": "^5.3.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.96.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}
